@@ -2,7 +2,7 @@
   "name": "Matcha Latte Light",
   "type": "light",
   "colors": {
-    "editor.background": "#74A662",
+    "editor.background": "#8fd277",
     "editor.foreground": "#2d3a2f",
     "editor.lineHighlightBackground": "#68985a",
     "editor.selectionBackground": "#5f8f52",
@@ -12,26 +12,26 @@
     "editorIndentGuide.activeBackground1": "#5f8f52",
     "editorLineNumber.foreground": "#5f8f52",
     "editorLineNumber.activeForeground": "#3d4f38",
-    "activityBar.background": "#74A662",
+    "activityBar.background": "#8fd277",
     "activityBar.foreground": "#2d3a2f",
     "activityBarBadge.background": "#3d4f38",
     "activityBarBadge.foreground": "#e4e4e4",
-    "sideBar.background": "#74A662",
+    "sideBar.background": "#8fd277",
     "sideBar.foreground": "#2d3a2f",
-    "sideBarSectionHeader.background": "#74A662",
-    "statusBar.background": "#74A662",
+    "sideBarSectionHeader.background": "#8fd277",
+    "statusBar.background": "#8fd277",
     "statusBar.foreground": "#2d3a2f",
-    "statusBar.noFolderBackground": "#74A662",
-    "titleBar.activeBackground": "#74A662",
+    "statusBar.noFolderBackground": "#8fd277",
+    "titleBar.activeBackground": "#8fd277",
     "titleBar.activeForeground": "#2d3a2f",
-    "titleBar.inactiveBackground": "#74A662",
+    "titleBar.inactiveBackground": "#8fd277",
     "titleBar.inactiveForeground": "#5f8f52",
-    "tab.activeBackground": "#74A662",
+    "tab.activeBackground": "#8fd277",
     "tab.inactiveBackground": "#7fb36e",
     "tab.activeForeground": "#2d3a2f",
     "tab.inactiveForeground": "#5f8f52",
-    "tab.border": "#74A662",
-    "panel.background": "#74A662",
+    "tab.border": "#8fd277",
+    "panel.background": "#8fd277",
     "panel.border": "#68985a",
     "input.background": "#68985a",
     "input.foreground": "#2d3a2f",
@@ -58,7 +58,7 @@
     "list.focusBackground": "#68985a",
     "list.focusForeground": "#2d3a2f",
     "list.highlightForeground": "#3d4f38",
-    "scrollbar.shadow": "#74A662",
+    "scrollbar.shadow": "#8fd277",
     "scrollbarSlider.background": "#5f8f52",
     "scrollbarSlider.hoverBackground": "#4a6d3f",
     "scrollbarSlider.activeBackground": "#3d4f38",
@@ -77,7 +77,7 @@
     "textBlockQuote.background": "#68985a",
     "textBlockQuote.border": "#5f8f52",
     "textCodeBlock.background": "#68985a",
-    "widget.shadow": "#74A662",
+    "widget.shadow": "#8fd277",
     "editorWidget.background": "#68985a",
     "editorWidget.foreground": "#2d3a2f",
     "editorWidget.border": "#5f8f52",
@@ -87,7 +87,10 @@
     "editorHint.foreground": "#3d4f38",
     "editorGutter.modifiedBackground": "#3d4f38",
     "editorGutter.addedBackground": "#2d6d1f",
-    "editorGutter.deletedBackground": "#c41e1e"
+    "editorGutter.deletedBackground": "#c41e1e",
+    "gitDecoration.ignoredResourceForeground": "#8b5f00",
+    "gitDecoration.deletedResourceForeground": "#8b0000",
+    "gitDecoration.modifiedResourceForeground": "#b8860b"
   },
   "tokenColors": [
     {
@@ -98,14 +101,14 @@
       ],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#5f8f52"
+        "foreground": "#6b8f5f"
       }
     },
     {
       "name": "Strings",
       "scope": "string",
       "settings": {
-        "foreground": "#3d4f38"
+        "foreground": "#a83a2a"
       }
     },
     {
@@ -116,7 +119,7 @@
         "storage.modifier"
       ],
       "settings": {
-        "foreground": "#3d4f38"
+        "foreground": "#2d3a2f"
       }
     },
     {
@@ -126,7 +129,7 @@
         "support.function"
       ],
       "settings": {
-        "foreground": "#2d3a2f"
+        "foreground": "#4a3f6b"
       }
     },
     {
@@ -136,14 +139,14 @@
         "variable.other"
       ],
       "settings": {
-        "foreground": "#2d3a2f"
+        "foreground": "#a83a2a"
       }
     },
     {
       "name": "Numbers",
       "scope": "constant.numeric",
       "settings": {
-        "foreground": "#8b5d00"
+        "foreground": "#b8860b"
       }
     },
     {
@@ -153,7 +156,7 @@
         "support.type"
       ],
       "settings": {
-        "foreground": "#3d4f38"
+        "foreground": "#4a3f6b"
       }
     },
     {
@@ -163,21 +166,38 @@
         "punctuation.definition.tag"
       ],
       "settings": {
-        "foreground": "#3d4f38"
+        "foreground": "#2d3a2f"
       }
     },
     {
       "name": "Attributes",
       "scope": "entity.other.attribute-name",
       "settings": {
-        "foreground": "#8b5d00"
+        "foreground": "#f8bc25"
       }
     },
     {
       "name": "CSS Properties",
       "scope": "support.type.property-name",
       "settings": {
-        "foreground": "#2d3a2f"
+        "foreground": "#4a3f6b"
+      }
+    },
+    {
+      "name": "Constants",
+      "scope": "constant",
+      "settings": {
+        "foreground": "#b8860b"
+      }
+    },
+    {
+      "name": "Namespaces",
+      "scope": [
+        "entity.name.namespace",
+        "support.type.object"
+      ],
+      "settings": {
+        "foreground": "#4a3f6b"
       }
     },
     {
@@ -188,7 +208,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#3d4f38"
+        "foreground": "#2d3a2f"
       }
     },
     {
@@ -198,8 +218,36 @@
         "string.other.link"
       ],
       "settings": {
-        "foreground": "#3d4f38",
+        "foreground": "#2d3a2f",
         "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Ignored Files",
+      "scope": "markup.ignored",
+      "settings": {
+        "foreground": "#8b5f00"
+      }
+    },
+    {
+      "name": "Dockerfile Keywords",
+      "scope": [
+        "keyword.operator.dockerfile",
+        "support.class.docker-command",
+        "entity.name.docker.command"
+      ],
+      "settings": {
+        "foreground": "#a83a2a"
+      }
+    },
+    {
+      "name": "Dim/Ignored Text",
+      "scope": [
+        "markup.strikethrough",
+        "text.ignored"
+      ],
+      "settings": {
+        "foreground": "#8b5f00"
       }
     }
   ]
